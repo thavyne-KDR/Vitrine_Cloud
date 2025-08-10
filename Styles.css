@@ -1,0 +1,961 @@
+/* ===== RESET E BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.main .container {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+/* Grupo Logo + Search Bar */
+.logo-search-group {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.logo h1 {
+    color: #3b82f6;
+    font-size: 1.8rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: #64748b;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #3b82f6;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.search-bar {
+    display: flex;
+    border: 2px solid #e2e8f0;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.search-bar:focus-within {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    background: #ffffff;
+}
+
+.search-bar input {
+    padding: 0.75rem 1.25rem;
+    border: none;
+    outline: none;
+    width: 300px;
+    font-size: 0.95rem;
+    background: transparent;
+    color: #374151;
+}
+
+.search-bar input::placeholder {
+    color: #9ca3af;
+}
+
+.search-btn {
+    padding: 0.75rem 1rem;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+    border-radius: 0 23px 23px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-btn:hover {
+    background: #2563eb;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.cart {
+    background: #3b82f6;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cart:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main {
+    padding: 2rem 0;
+}
+
+.layout-with-sidebar {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    max-width: none;
+    margin: 0;
+}
+
+.sidebar {
+    flex: 0 0 240px;
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    margin-left: 1rem;
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.sidebar-section {
+    margin-bottom: 2rem;
+}
+
+.sidebar-section:last-child {
+    margin-bottom: 0;
+}
+
+.sidebar-title {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #374151;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #3b82f6;
+}
+
+.sidebar-menu {
+    list-style: none;
+}
+
+.sidebar-menu li {
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-menu a {
+    color: #6b7280;
+    text-decoration: none;
+    padding: 0.75rem 0.5rem;
+    display: block;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.sidebar-menu a:hover {
+    color: #3b82f6;
+    background: #f1f5f9;
+    padding-left: 1rem;
+}
+
+/* ===== SEÇÃO DE PREÇOS ===== */
+.sidebar-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    padding: 0.75rem 1rem;
+    background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+    border-radius: 8px;
+    border-left: 4px solid #3b82f6;
+}
+
+/* Tags de preço */
+.price-tags {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.price-tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #475569;
+    position: relative;
+    overflow: hidden;
+}
+
+.price-tag::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.price-tag:hover::before {
+    left: 100%;
+}
+
+.price-tag:hover {
+    background: #f1f5f9;
+    border-color: #3b82f6;
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+}
+
+.price-tag.active {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    border-color: #1d4ed8;
+    color: white;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.price-label {
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Divisor */
+.price-divider {
+    position: relative;
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.price-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #e2e8f0, transparent);
+}
+
+.price-divider span {
+    background: white;
+    color: #64748b;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* Filtro personalizado */
+.custom-price-filter {
+    background: linear-gradient(135deg, #f8fafc, #ffffff);
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 2px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.price-range-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.price-input-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.75rem;
+}
+
+.price-input-group {
+    flex: 1;
+}
+
+.price-input-group label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.currency {
+    position: absolute;
+    left: 0.75rem;
+    color: #64748b;
+    font-weight: 600;
+    font-size: 0.9rem;
+    z-index: 1;
+}
+
+.price-input {
+    width: 100%;
+    padding: 0.75rem 0.75rem 0.75rem 2rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #1e293b;
+    transition: all 0.3s ease;
+}
+
+.price-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    background: #fafbfc;
+}
+
+.price-separator {
+    color: #94a3b8;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+}
+
+.apply-filter-btn {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.apply-filter-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.apply-filter-btn:hover::before {
+    left: 100%;
+}
+
+.apply-filter-btn:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+.apply-filter-btn:active {
+    transform: translateY(0);
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.main-content {
+    flex: 1;
+    margin-right: 1rem;
+    padding-left: 1rem;
+}
+
+.featured-section {
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #3b82f6;
+    margin-bottom: 0.5rem;
+}
+
+.section-description {
+    color: #64748b;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/* ===== PRODUTOS GRID ===== */
+.products-grid {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 3rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    position: relative;
+    overflow: hidden;
+    
+    /* Layout */
+    display: block;
+    width: 100%;
+    min-height: 800px;
+}
+
+.products-grid::after {
+    content: "";
+    display: block;
+    clear: both;
+    height: 0;
+}
+
+.products-grid::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+    border-radius: 16px 16px 0 0;
+}
+
+/* ===== PRODUTO BASE ===== */
+.product {
+    /* Borda, padding e margem */
+    border: 2px solid #e2e8f0;
+    padding: 1.5rem;
+    margin: 1rem;
+    
+    /* Centralizar conteúdo */
+    text-align: center;
+    
+    /* Estilo visual */
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    position: relative;
+    
+    /* Display padrão: inline-block */
+    display: inline-block;
+    vertical-align: top;
+    
+    /* Tamanho base consistente */
+    width: 280px;
+    height: 450px;
+    
+    /* Evitar quebras indesejadas */
+    box-sizing: border-box;
+}
+
+.product:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Largura e altura fixas */
+.product img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+}
+
+.product-info h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+    line-height: 1.3;
+}
+
+.product-info .genre {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+}
+
+.product-info .price {
+    background: #f8fafc;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border: 1px solid #e2e8f0;
+}
+
+.current {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #059669;
+    display: block;
+    text-shadow: 0 1px 2px rgba(5, 150, 105, 0.1);
+}
+
+.old {
+    color: #94a3b8;
+    text-decoration: line-through;
+    font-size: 1rem;
+    display: block;
+    margin-top: 0.3rem;
+}
+
+.btn-buy {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    padding: 0.875rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 2px 4px rgba(59, 130, 246, 0.2);
+}
+
+.btn-buy:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+/* ===== PROPRIEDADES DISPLAY ===== */
+
+/* 1. DISPLAY: INLINE - Produtos demonstram comportamento inline */
+.product-inline {
+    /* inline-block simula inline mas mantém dimensões */
+    display: inline-block !important;
+    width: 280px !important;
+    height: 450px !important;
+    margin: 1rem !important;
+    padding: 1.5rem !important;
+    vertical-align: top !important;
+    box-sizing: border-box !important;
+    
+    /* aparência mais compacta */
+    border: 3px solid #3b82f6 !important;
+    background: linear-gradient(135deg, #eff6ff, #ffffff) !important;
+}
+
+.product-inline::before {
+    content: "INLINE" !important;
+    position: absolute !important;
+    top: -10px !important;
+    left: 10px !important;
+    background: #3b82f6 !important;
+    color: white !important;
+    padding: 2px 8px !important;
+    font-size: 0.7rem !important;
+    font-weight: bold !important;
+    border-radius: 4px !important;
+}
+
+.product-inline img {
+    width: 100% !important;
+    height: 140px !important;
+}
+
+.product-inline .product-info {
+    height: 220px !important;
+}
+
+.product-inline .product-info h3 {
+    font-size: 1.1rem !important;
+}
+
+.product-inline .btn-buy {
+    padding: 0.7rem 1rem !important;
+    font-size: 0.9rem !important;
+}
+
+/* 2. DISPLAY: BLOCK - Produto ocupa toda largura disponível */
+.product-block {
+    display: block !important;
+    width: 100% !important;
+    margin: 2rem 0 !important;
+    padding: 2.5rem !important;
+    min-height: 220px !important;
+    
+    /* Layout interno flexível */
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    text-align: left !important;
+    gap: 2.5rem !important;
+    
+    /* Estilo especial para block */
+    background: linear-gradient(135deg, #fef3c7, #ffffff) !important;
+    border: 3px solid #f59e0b !important;
+    position: relative !important;
+}
+
+.product-block::before {
+    content: "BLOCK" !important;
+    position: absolute !important;
+    top: -10px !important;
+    left: 15px !important;
+    background: #f59e0b !important;
+    color: white !important;
+    padding: 2px 8px !important;
+    font-size: 0.7rem !important;
+    font-weight: bold !important;
+    border-radius: 4px !important;
+}
+
+.product-block img {
+    width: 300px !important;
+    height: 170px !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+    border-radius: 12px !important;
+}
+
+.product-block .product-info {
+    flex: 1 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    height: auto !important;
+    justify-content: space-between !important;
+    min-height: 170px !important;
+}
+
+.product-block .product-details {
+    flex: 1 !important;
+}
+
+.product-block .product-details h3 {
+    font-size: 2rem !important;
+    margin-bottom: 0.75rem !important;
+    color: #1e293b !important;
+}
+
+.product-block .product-details .genre {
+    font-size: 1.2rem !important;
+    margin-bottom: 0 !important;
+}
+
+.product-block .product-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    gap: 1.5rem !important;
+}
+
+.product-block .product-actions .price {
+    margin-bottom: 0 !important;
+    text-align: right !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.product-block .product-actions .current {
+    font-size: 2.2rem !important;
+}
+
+.product-block .product-actions .old {
+    font-size: 1.3rem !important;
+}
+
+.product-block .product-actions .btn-buy {
+    width: 180px !important;
+    margin: 0 !important;
+    padding: 1rem 1.5rem !important;
+}
+
+/* 3. DISPLAY: INLINE-BLOCK - Respeitam largura e altura, mas ficam em linha */
+.product-inline-block {
+    display: inline-block !important;
+    width: 280px !important;
+    height: 450px !important;
+    vertical-align: top !important;
+    margin: 1rem !important;
+    box-sizing: border-box !important;
+    
+    /* Estilo especial para inline-block */
+    border: 3px solid #10b981 !important;
+    background: linear-gradient(135deg, #ecfdf5, #ffffff) !important;
+    position: relative !important;
+}
+
+.product-inline-block::before {
+    content: "INLINE-BLOCK" !important;
+    position: absolute !important;
+    top: -10px !important;
+    left: 10px !important;
+    background: #10b981 !important;
+    color: white !important;
+    padding: 2px 8px !important;
+    font-size: 0.7rem !important;
+    font-weight: bold !important;
+    border-radius: 4px !important;
+}
+
+.product-inline-block img {
+    width: 100% !important;
+    height: 160px !important;
+}
+
+.product-inline-block .product-info {
+    height: 220px !important;
+}
+
+/* 4. DISPLAY: NONE - Produto desaparece completamente */
+.product-none {
+    display: none !important;
+}
+
+/* 5. VISIBILITY: HIDDEN - Produto fica invisível mas ocupa espaço */
+.product-hidden {
+    visibility: visible !important;
+    display: inline-block !important;
+    width: 280px !important;
+    height: 450px !important;
+    margin: 1rem !important;
+    border: 3px solid #ef4444 !important;
+    position: relative !important;
+    background: linear-gradient(135deg, #fef2f2, #ffffff) !important;
+}
+
+.product-hidden::before {
+    content: "HIDDEN" !important;
+    position: absolute !important;
+    top: -10px !important;
+    left: 10px !important;
+    background: #ef4444 !important;
+    color: white !important;
+    padding: 4px 12px !important;
+    font-size: 0.75rem !important;
+    font-weight: bold !important;
+    border-radius: 4px !important;
+    z-index: 10 !important;
+}
+
+/* Produto padrão inline-block */
+.product:not([class*="product-"]) {
+    border: 3px solid #8b5cf6 !important;
+    background: linear-gradient(135deg, #f3e8ff, #ffffff) !important;
+    position: relative !important;
+}
+
+.product:not([class*="product-"])::before {
+    content: "DEFAULT" !important;
+    position: absolute !important;
+    top: -10px !important;
+    left: 10px !important;
+    background: #8b5cf6 !important;
+    color: white !important;
+    padding: 2px 8px !important;
+    font-size: 0.7rem !important;
+    font-weight: bold !important;
+    border-radius: 4px !important;
+}
+
+/* ===== SEÇÕES DE DISPLAY ===== */
+.display-section {
+    margin: 3rem 0;
+    padding: 2rem 0;
+    clear: both;
+}
+
+.display-section:not(:last-child) {
+    border-bottom: 3px solid #f1f5f9;
+    margin-bottom: 4rem;
+    padding-bottom: 3rem;
+}
+
+.display-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 2rem;
+    text-align: left;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Container específico para produtos inline */
+.display-section:nth-child(1) {
+    display: block;
+    text-align: center;
+}
+
+.display-section:nth-child(1) .product-inline {
+    display: inline-block !important;
+    width: 280px !important;
+    margin: 1rem !important;
+    vertical-align: top !important;
+}
+
+/* Container específico para produtos inline-block */
+.display-section:nth-child(3) {
+    display: block;
+    text-align: center;
+}
+
+.display-section:nth-child(3) .product-inline-block {
+    display: inline-block !important;
+    width: 280px !important;
+    margin: 1rem !important;
+    vertical-align: top !important;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: white;
+    padding: 2rem 0;
+    margin-top: 4rem;
+    border-top: 4px solid #3b82f6;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-text p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-text p:first-child {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.footer-text p:last-child {
+    color: #94a3b8;
+}
+
+.footer-text code {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+    .layout-with-sidebar {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        flex: none;
+    }
+    
+    .product {
+        width: 100% !important;
+        margin: 0.5rem 0 !important;
+    }
+    
+    .product img {
+        width: 100% !important;
+        max-width: 250px !important;
+    }
+}

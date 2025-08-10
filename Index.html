@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Gaming Store</title>
+    <link rel="stylesheet" href="Styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-search-group">
+                    <div class="logo">
+                        <h1>☁️ Cloud</h1>
+                    </div>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Buscar jogos...">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="#" class="nav-link">Início</a>
+                    <a href="#" class="nav-link">Jogos</a>
+                    <a href="#" class="nav-link">Promoções</a>
+                    <a href="#" class="nav-link">Suporte</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="#" class="cart">🛒 Carrinho</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="layout-with-sidebar">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">Categorias</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#" class="sidebar-link">Ação</a></li>
+                            <li><a href="#" class="sidebar-link">RPG</a></li>
+                            <li><a href="#" class="sidebar-link">Estratégia</a></li>
+                            <li><a href="#" class="sidebar-link">Aventura</a></li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">Plataformas</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#" class="sidebar-link">PC</a></li>
+                            <li><a href="#" class="sidebar-link">PlayStation</a></li>
+                            <li><a href="#" class="sidebar-link">Xbox</a></li>
+                            <li><a href="#" class="sidebar-link">Nintendo Switch</a></li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-section">
+                        <h3 class="sidebar-title">Filtrar por Preço</h3>
+                        
+                        <!-- Filtros rápidos -->
+                        <div class="price-tags">
+                            <button class="price-tag active" data-range="all">
+                                <span class="price-label">Todos</span>
+                            </button>
+                            <button class="price-tag" data-range="0-50">
+                                <span class="price-label">Até R$ 50</span>
+                            </button>
+                            <button class="price-tag" data-range="50-100">
+                                <span class="price-label">R$ 50-100</span>
+                            </button>
+                            <button class="price-tag" data-range="100-200">
+                                <span class="price-label">R$ 100-200</span>
+                            </button>
+                            <button class="price-tag" data-range="200+">
+                                <span class="price-label">R$ 200+</span>
+                            </button>
+                        </div>
+
+                        <!-- Divisor -->
+                        <div class="price-divider">
+                            <span>ou defina sua faixa</span>
+                        </div>
+                        
+                        <!-- Range slider personalizado -->
+                        <div class="custom-price-filter">
+                            <div class="price-range-container">
+                                <div class="price-input-row">
+                                    <div class="price-input-group">
+                                        <label for="min-price">Min</label>
+                                        <div class="input-wrapper">
+                                            <span class="currency">R$</span>
+                                            <input type="number" id="min-price" class="price-input" placeholder="0" min="0" max="500">
+                                        </div>
+                                    </div>
+                                    <div class="price-separator">—</div>
+                                    <div class="price-input-group">
+                                        <label for="max-price">Max</label>
+                                        <div class="input-wrapper">
+                                            <span class="currency">R$</span>
+                                            <input type="number" id="max-price" class="price-input" placeholder="500" min="0" max="1000">
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="apply-filter-btn">
+                                    Filtrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="main-content">
+                    <section class="featured-section">
+                        <h2 class="section-title">Catálogo</h2>
+                    </section>
+
+                    <!-- Grid de Produtos - 9 jogos com diferentes displays -->
+                    <div class="products-grid">
+                        
+                        <!-- Produto 1: display: inline -->
+                        <div class="product product-inline">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg" alt="Elden Ring">
+                            <div class="product-info">
+                                <h3>Elden Ring</h3>
+                                <p class="genre">RPG • Souls-like</p>
+                                <div class="price">
+                                    <span class="current">R$ 259,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+
+                        <!-- Produto 2: display: inline -->
+                        <div class="product product-inline">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg" alt="Hogwarts Legacy">
+                            <div class="product-info">
+                                <h3>Hogwarts Legacy</h3>
+                                <p class="genre">RPG • Aventura</p>
+                                <div class="price">
+                                    <span class="current">R$ 249,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+
+                        <!-- Produto 3: display: inline -->
+                        <div class="product product-inline">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" alt="Grand Theft Auto V">
+                            <div class="product-info">
+                                <h3>Grand Theft Auto V</h3>
+                                <p class="genre">Ação • Mundo Aberto</p>
+                                <div class="price">
+                                    <span class="current">R$ 89,90</span>
+                                    <span class="old">R$ 149,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+                        <!-- Produto 4: display: block -->
+                        <div class="product product-block">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg" alt="Cyberpunk 2077">
+                            <div class="product-info">
+                                <div class="product-details">
+                                    <h3>Cyberpunk 2077</h3>
+                                    <p class="genre">RPG • Ficção Científica</p>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="price">
+                                        <span class="current">R$ 149,90</span>
+                                        <span class="old">R$ 249,90</span>
+                                    </div>
+                                    <button class="btn-buy">Adquirir</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Produto 5: display: inline-block -->
+                        <div class="product product-inline-block">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg" alt="Red Dead Redemption 2">
+                            <div class="product-info">
+                                <h3>Red Dead Redemption 2</h3>
+                                <p class="genre">Ação • Mundo Aberto</p>
+                                <div class="price">
+                                    <span class="current">R$ 179,90</span>
+                                    <span class="old">R$ 259,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+
+                        <!-- Produto 6: display: inline-block -->
+                        <div class="product product-inline-block">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg" alt="Forza Horizon 5">
+                            <div class="product-info">
+                                <h3>Forza Horizon 5</h3>
+                                <p class="genre">Corrida • Mundo Aberto</p>
+                                <div class="price">
+                                    <span class="current">R$ 199,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+
+                        <!-- Produto 7: display: none -->
+                        <div class="product product-none">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg" alt="Spider-Man Remastered">
+                            <div class="product-info">
+                                <h3>Spider-Man Remastered</h3>
+                                <p class="genre">Ação • Super-herói</p>
+                                <div class="price">
+                                    <span class="current">R$ 199,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+
+                        <!-- Produto 8: visibility: hidden -->
+                        <div class="product product-hidden">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg" alt="God of War">
+                            <div class="product-info">
+                                <h3>God of War</h3>
+                                <p class="genre">Ação • Aventura</p>
+                                <div class="price">
+                                    <span class="current">R$ 199,90</span>
+                                    <span class="old">R$ 299,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+
+                        <!-- Produto 9: display padrão (inline-block) -->
+                        <div class="product">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/header.jpg" alt="Assassin's Creed Valhalla">
+                            <div class="product-info">
+                                <h3>Assassin's Creed Valhalla</h3>
+                                <p class="genre">Ação • RPG</p>
+                                <div class="price">
+                                    <span class="current">R$ 159,90</span>
+                                    <span class="old">R$ 299,90</span>
+                                </div>
+                                <button class="btn-buy">Adquirir</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>🎮 <strong>Cloud Gaming Store</strong> - Demonstração das Propriedades CSS Display | Projeto Educativo de CSS</p>
+                    <p>Este projeto demonstra os diferentes comportamentos das propriedades <code>display: inline</code>, <code>display: block</code>, <code>display: inline-block</code>, <code>display: none</code> e <code>visibility: hidden</code></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
